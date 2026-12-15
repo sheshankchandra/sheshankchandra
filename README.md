@@ -80,9 +80,9 @@ Away from code, I enjoy photography, follow Formula 1, and train at the gym. I a
 ## Todoist activity
 
 <!-- TODO-IST:START -->
-🏆 **17,039** karma points  
-🌱 **1** tasks completed today  
-✅ **2,717** tasks completed overall  
+🏆 **17,038** karma points  
+🌱 **0** tasks completed today  
+✅ **2,718** tasks completed overall  
 ⏳ **38 days** longest streak
 <!-- TODO-IST:END -->
 
